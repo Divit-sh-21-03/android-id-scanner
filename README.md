@@ -17,3 +17,6 @@ The main focus here is keeping the data extraction secure and modular. It uses a
 * Clone the repo and open it in Android Studio.
 * Sync Gradle to pull the ML Kit dependencies.
 * Run it on a physical Android device (CameraX emulator can be a bit glitchy).
+
+---
+> **Note on the demo video:** The screen temporarily goes black when the fingerprint prompt appears. This is an expected Android OS security feature that automatically blocks screen recording during biometric authentication to protect the user's secure enclave.
